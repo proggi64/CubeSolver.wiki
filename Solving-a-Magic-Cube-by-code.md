@@ -3,8 +3,8 @@ CubeSolver is a Java project that solves a Magic Cube. Currently it has no usefu
 The code is completely documented with JavaDoc. A good starting point to understand its API is the **YellowCornersOrientationStepTest** unit test.
 
 The code is separated into two main parts:
-* The cube model
-* The solution algorithms
+* The cube model (de.webkasi.cube)
+* The solution algorithms (de.webkasi.cube.solver)
 
 The cube model consists of the static model **Cube** and the dynamic movements in **CubeFaceRotator**.
 
